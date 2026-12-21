@@ -3,10 +3,10 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.1-alpha/Heirs-of-Dust-Windows-x64-v0.1.1-alpha.zip"><img src="media/download.svg" width="338" alt="Download Heirs of Dust · Скачать «Наследники праха» · Windows x64 · English + Русский"></a>
+  <a href="https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.2-alpha/Heirs-of-Dust-Windows-x64-v0.1.2-alpha.zip"><img src="media/download.svg" width="338" alt="Download Heirs of Dust · Скачать «Наследники праха» · Windows x64 · English + Русский"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/tag/v0.1.1-alpha">v0.1.1-alpha</a> ·
+  <a href="https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/tag/v0.1.2-alpha">v0.1.2-alpha</a> ·
   <a href="#наследники-праха">По-русски</a> ·
   <a href="https://github.com/Razbeg/Heirs-of-Dust-Releases/releases">Releases</a>
 </p>
@@ -27,7 +27,7 @@ Raise two identical skeletons at the altar. Put one to work building your necrop
 
 ## Getting started
 
-1. [Download the Windows x64 ZIP](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.1-alpha/Heirs-of-Dust-Windows-x64-v0.1.1-alpha.zip) and extract it into a new folder. [SHA-256 checksum](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.1-alpha/Heirs-of-Dust-Windows-x64-v0.1.1-alpha.zip.sha256)
+1. [Download the Windows x64 ZIP](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.2-alpha/Heirs-of-Dust-Windows-x64-v0.1.2-alpha.zip) and extract it into a new folder. [SHA-256 checksum](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.2-alpha/Heirs-of-Dust-Windows-x64-v0.1.2-alpha.zip.sha256)
 2. Run `HeirsOfDust.exe`. Keep `HeirsOfDust_Data` and the other files beside it.
 3. Choose **New game** (**Новая партия**) or **Continue** (**Продолжить**). Starting a new game replaces your current save after confirmation.
 
@@ -47,7 +47,7 @@ Raise two identical skeletons at the altar. Put one to work building your necrop
 
 ## Наследники праха
 
-**[Скачать для Windows x64](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.1-alpha/Heirs-of-Dust-Windows-x64-v0.1.1-alpha.zip)** · [Описание версии v0.1.1-alpha](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/tag/v0.1.1-alpha) · [SHA-256](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.1-alpha/Heirs-of-Dust-Windows-x64-v0.1.1-alpha.zip.sha256)
+**[Скачать для Windows x64](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.2-alpha/Heirs-of-Dust-Windows-x64-v0.1.2-alpha.zip)** · [Описание версии v0.1.2-alpha](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/tag/v0.1.2-alpha) · [SHA-256](https://github.com/Razbeg/Heirs-of-Dust-Releases/releases/download/v0.1.2-alpha/Heirs-of-Dust-Windows-x64-v0.1.2-alpha.zip.sha256)
 
 **Ваш первый скелет может строить город, пока его тень сражается за вас.**
 
